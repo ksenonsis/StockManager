@@ -182,7 +182,7 @@ public class DbManager
         while (r.Read())
             list.Add(new Supplier
             {
-                Id = r.GetInt32(0), Name = r.GetString(1),
+                Id = r.GetInt32(0), Name = r.GetString(1)
                 ContactPerson = r.IsDBNull(2) ? null : r.GetString(2),
                 Phone = r.IsDBNull(3) ? null : r.GetString(3),
                 Email = r.IsDBNull(4) ? null : r.GetString(4),
